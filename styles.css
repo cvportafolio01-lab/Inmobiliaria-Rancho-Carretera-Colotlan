@@ -538,3 +538,60 @@ h1, h2, h3, h4, h5, h6 {
     .whatsapp-luxury { width: 65px; height: 65px; font-size: 1.8rem; }
     .property-img { height: 220px; }
 }
+/* ========================================
+   FIX HOVER PARA MÓVIL (TOUCH DEVICES)
+======================================== */
+@media (hover: none) and (pointer: coarse) {
+
+    /* ===== CARDS ===== */
+    .card-luxury:active {
+        transform: translateY(-20px);
+        box-shadow: 0 40px 90px var(--shadow-dorado);
+    }
+
+    .card-luxury:active::before {
+        transform: scaleX(1);
+    }
+
+    .card-luxury:active .icono-dorado {
+        transform: scale(1.15) rotate(360deg);
+    }
+
+    /* ===== PROPIEDADES ===== */
+    .property-card:active {
+        transform: translateY(-15px);
+        box-shadow: 0 30px 70px var(--shadow-dorado);
+    }
+
+    .property-card:active .property-img {
+        transform: scale(1.1);
+    }
+
+    /* ===== LISTA (características) ===== */
+    .hover-list li:active {
+        background: rgba(255, 215, 0, 0.1);
+        border-radius: 8px;
+        transform: translateX(5px);
+    }
+
+    .hover-list li:active i {
+        color: var(--dorado-oscuro);
+        transform: scale(1.2);
+    }
+
+    /* ===== BOTONES ===== */
+    .btn-dorado:active {
+        transform: translateY(-5px) scale(1.05);
+        box-shadow: 0 25px 50px var(--shadow-dorado);
+    }
+
+    /* ===== NAV LINKS ===== */
+    .navbar-nav .nav-link:active {
+        color: #ffd700 !important;
+        background: rgba(255,215,0,0.1);
+    }
+}
+/* Quita el efecto azul feo al tocar */
+* {
+    -webkit-tap-highlight-color: transparent;
+}
